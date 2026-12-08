@@ -1,0 +1,7 @@
+{
+  "name": "fast-sock",
+  "version": "0.4.0",
+  "description": "Realtime socket helper",
+  "bin": { "fast-sock": "bin/fast-sock.js" },
+  "main": "src/index.js"
+}
